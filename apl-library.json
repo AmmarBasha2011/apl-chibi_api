@@ -3,7 +3,7 @@
  "package": "chibi_api",
  "version": "1.0.0",
  "title": "مكتبة chibi_api للغة APL",
- "description": "مكتبة chibi_api للغة APL. كلمات عربية للغة APL تلف حزمة chibi_api.",
+ "description": "بناء عملاء واجهات REST بأسماء عربية: الطلبات الداخلية وإنشاؤها.",
  "entry": "chibi_api_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
